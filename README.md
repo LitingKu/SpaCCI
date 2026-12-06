@@ -5,6 +5,12 @@
 
 # SpaCCI: Spatially Aware Cell-Cell Interaction Analysis
 
+[![CRAN version](https://www.r-pkg.org/badges/version/SpaCCI)](https://CRAN.R-project.org/package=SpaCCI)
+[![CRAN downloads (total)](https://cranlogs.r-pkg.org/badges/grand-total/SpaCCI)](https://CRAN.R-project.org/package=SpaCCI)
+[![CRAN downloads (last month)](https://cranlogs.r-pkg.org/badges/SpaCCI)](https://CRAN.R-project.org/package=SpaCCI)
+[![GitHub stars](https://img.shields.io/github/stars/LitingKu/SpaCCI?style=social)](https://github.com/LitingKu/SpaCCI/stargazers)
+[![Tutorials](https://img.shields.io/badge/docs-tutorials-blue)](https://litingku.github.io/SpaCCI/)
+
 ---
 
 ## SpaCCI key features
