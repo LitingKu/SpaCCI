@@ -48,8 +48,11 @@ devtools::install_github("LitingKu/SpaCCI")
 
 ---
 If you find our package useful, please cite:
-A spatial atlas of chemoradiation therapy in pancreatic cancer identifies cellular and microenvironmental determinants of persister populations
+
+A spatial atlas of chemoradiation therapy in pancreatic cancer identifies cellular and microenvironmental determinants of persister populations.
+
 Vincent Bernard, Li-Ting Ku, Tianyu Wang, Ariana Acevedo-Diaz, Kimal I Rajapakshe, Galia Jacobson, Daniela Tovar, Jimin Min, Guangsheng Pei, Candise Tat, Ayush Suresh, Ching-Wei D. Tzeng, Matthew HG Katz, Manoop S. Bhutani, Huaming Wang, Robert A Wolff, Cara Haymaker, Ethan B Ludmir, Huocong Huang, Xiongfeng Chen, Liang Li, Albert C. Koong, Linghua Wang, Nicholas E Navin, Dadi Jiang, Ziyi Li, Anirban Maitra, Eugene J Koay
+
 bioRxiv 2025.06.20.660757; doi: https://doi.org/10.1101/2025.06.20.660757
 
 
